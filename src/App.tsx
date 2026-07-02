@@ -7,14 +7,14 @@ function App() {
   const employee = {
     id : 1,
     name:"Balu",
-    Salary : 20000,
+    salary :20000,
     department:"IT"
   }
   return (
     <>
     <Child name ="vignesh"  age = {20}/>
     <Child />
-    <Addition/>
+    <Addition num1 ={10} num2 = {20}/>
       <EmployeeDetails emp={employee}/>
       
     </>

@@ -1,9 +1,15 @@
+type AdditionProps ={
+    num1 : number,
+    num2 : number
+}
 
-
-function Addition() {
+function Addition({num1,num2}:AdditionProps) {
   return (
     <>
-      
+      <h2>Number1 : {num1}</h2>
+      <h2>Number2 : {num2}</h2>
+      <h2>Addition : {num1+num2}</h2>
+      <hr />
     </>
   )
 }

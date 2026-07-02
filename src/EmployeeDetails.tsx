@@ -1,21 +1,21 @@
 type employee = {
-  id:number;
-  name:string;
-  salary:number;
-  department:string;
+  id:number,
+  name:string,
+  salary:number,
+  department:string,
 }
 
 type EmployeeDetailsProps = {
-  emp : employee;
+  emp : employee
 }
 
 function EmployeeDetails({emp} : EmployeeDetailsProps) {
   return (
     <>  
-      <h3>Id : {emp.id}</h3>
-      <h3>Name : {emp.name}</h3>
-      <h3>Salary : {emp.salary}</h3>
-      <h3>Department : {emp.department}</h3>
+      <h1>Id : {emp.id}</h1>
+      <h1>Employee Name : {emp.name}</h1>
+      <h1>Salary : {emp.salary}</h1>
+      <h1>Department : {emp.department}</h1>
     </>
   )
 }
