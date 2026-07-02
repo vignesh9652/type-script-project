@@ -1,14 +1,14 @@
 type ChildProps = {
-    name ?: string,
-    age ?: number
+    name?: string,
+    age?: number
 }
 
-function Child({name,age}) {
+function Child({name="Guest",age=25 }:ChildProps) {
 
   return (
     <>
-      <h1>Name : {name}</h1>
-      <h1>Age : {age}</h1>
+      <h3>Name : {name}</h3>
+      <h2>Age : {age}</h2>
     </>
   )
 }
